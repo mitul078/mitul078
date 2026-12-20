@@ -67,16 +67,8 @@ Exploratory data analysis of customer spending, repeat purchases, recency and se
 
 ---
 
-### 3. [Operational Analysis: Cancellations & RTO](https://github.com/mitul078/operational_analysis)
+### 3. [Inventory - Warehouse Operation Analysis](https://github.com/mitul078/inventory_analysis)
 **Tools:** PostgreSQL, Power BI, Excel, Power Query, DAX
-
-Analysis of e-commerce orders to understand cancellations, Return-to-Origin (RTO) patterns, delivery failures and courier performance.
-
-- Used JOINs, aggregates, CTEs, subqueries and window functions in PostgreSQL.
-- Analysed **400 orders**: 219 delivered, 83 RTO, 50 cancelled and 48 in transit (overall RTO rate **20.75%**).
-- **COD orders showed a higher observed RTO rate than prepaid (24.73% vs 12.00%).**
-- Estimated RTO-related logistics cost at **₹12,296.93** (about ₹148.16 per RTO order).
-- Built a two-page Power BI report: Operational Overview and RTO Root Cause Analysis.
 
 ---
 
