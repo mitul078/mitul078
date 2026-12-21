@@ -1,6 +1,6 @@
 # Hi, I'm Mitul Jodhani 👋
 
-### Junior Data Analyst | SQL · Excel · Power BI · Python
+### Data Analyst(Fresher) | SQL · Excel · Power BI · Python
 
 I turn raw data into clear insights that support business decisions. I work with SQL (PostgreSQL), Excel and Power Query, Power BI with DAX, and Python (Pandas, Matplotlib), and I enjoy taking a project from messy data all the way to a dashboard and a set of recommendations.
 
@@ -47,10 +47,8 @@ I turn raw data into clear insights that support business decisions. I work with
 
 An end-to-end analysis of retail sales data covering revenue, profit, regional performance and discount impact.
 
-- Cleaned raw sales records with Power Query: removed exact duplicates, handled missing values and standardised text formatting.
-- Answered 15+ business questions in PostgreSQL, including top products, cumulative monthly revenue and best month per region.
-- Built an interactive two-page Power BI dashboard with KPI cards, charts and slicers.
-- **Insights:** the West region generated the highest revenue, Furniture was the top-revenue category, and North had the highest regional profit margin.
+- Cleaned 1,844 raw sales records with Power Query (removed 18 duplicates, handled missing values) and analyzed revenue, profit, and regional performance in PostgreSQL, covering ₹75.3 lakh revenue at an 11.15% profit margin.
+- Built a 2-page Power BI dashboard (KPI cards, slicers, DAX) showing the West and South regions generate 67% of revenue and Furniture contributes 57%.
 
 ---
 
@@ -59,15 +57,17 @@ An end-to-end analysis of retail sales data covering revenue, profit, regional p
 
 Exploratory data analysis of customer spending, repeat purchases, recency and segments.
 
-- Analysed **385 unique customers** across **1,826 sales records**.
-- Found that **79.74% of customers (307)** made repeat purchases, with an average of **2.86 orders** per customer.
-- Revenue distribution was right-skewed: a smaller group of customers contributes disproportionately high revenue.
-- The **Consumer segment** generated the highest revenue (about ₹42.68 lakh).
-- Recommended actions on retention, re-engagement and high-value customer identification.
+- Performed EDA with Pandas on 1,826 transactions from 385 customers, finding 79.7% were repeat buyers, with an average of 2.86 orders per customer.
+- Visualized spending distribution, recency, and segment performance with Matplotlib, showing the Consumer segment generates about 57% of revenue.
 
 ---
 
 ### 3. [Inventory - Warehouse Operation Analysis](https://github.com/mitul078/inventory_analysis)
+
+an end-to-end analysis of inventory and warehouse operations.
+
+- Analyzed 1,500+ inventory, order, and product records across 5 warehouses using PostgreSQL JOINs and CTEs, finding 52.8% of product-warehouse records were overstocked or out of stock (112 overstock, 20 stockouts) in the Nov 2026 snapshot.
+- Built a 3-page Power BI dashboard (DAX, data modeling) tracking ₹5.68 crore inventory value, 245 damaged units, and 13% delayed orders.
 **Tools:** PostgreSQL, Power BI, Excel, Power Query, DAX
 
 ---
