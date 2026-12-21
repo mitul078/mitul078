@@ -63,8 +63,9 @@ Exploratory data analysis of customer spending, repeat purchases, recency and se
 ---
 
 ### 3. [Inventory - Warehouse Operation Analysis](https://github.com/mitul078/inventory_analysis)
+**Tools:** Excel, Power Query, PostgreSQL, Power BI, DAX
 
-an end-to-end analysis of inventory and warehouse operations.
+An end-to-end analysis of inventory and warehouse operations.
 
 - Analyzed 1,500+ inventory, order, and product records across 5 warehouses using PostgreSQL JOINs and CTEs, finding 52.8% of product-warehouse records were overstocked or out of stock (112 overstock, 20 stockouts) in the Nov 2026 snapshot.
 - Built a 3-page Power BI dashboard (DAX, data modeling) tracking ₹5.68 crore inventory value, 245 damaged units, and 13% delayed orders.
